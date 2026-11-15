@@ -97,4 +97,4 @@ More, with write-ups: [harsh-virani.vercel.app](https://harsh-virani.vercel.app)
 </p>
 
 - **Experience:** Software Engineer, AI & Full-Stack at TechStaunch — shipped enterprise GenAI systems (RAG pipelines, chatbots, agentic workflows) and on-premise LLM + RAG under privacy / data-residency constraints, alongside a production e-commerce platform.
-- **Research:** LLM-ecosystem survey · AI-augmented low-code / no-code platforms — [portfolio / about](https://harsh-virani.vercel.app/about)
+- **Research:** LLM-ecosystem survey · AI-augmented low-code / no-code platforms — [portfolio / about](https://harshvirani.dev/about)
